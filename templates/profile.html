@@ -47,7 +47,7 @@ document.addEventListener('error', e => {
 }, true);
 </script>
 </head>
-<body class="tv" data-theme="{{ s.theme }}" data-mode="{{ s.mode }}" data-avatar="{{ s.avatar }}" data-icons="{{ s.icons }}"{% if s.css %} style="{{ s.css }}"{% endif %}>
+<body class="tv" data-theme="{{ s.theme }}" data-mode="{{ s.mode }}" data-avatar="{{ s.avatar }}" data-icons="{{ s.icons }}" style="--cover-height: {{ s.cover_height }};{% if s.css %} {{ s.css }}{% endif %}">
 {% if cfg.official_site and not noindex %}
 <style>.official-site{margin:0;padding:8px 16px;background:#141b2e;color:#fff;text-align:center;font:500 .84rem/1.4 system-ui,sans-serif}.official-site a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:2px}</style>
 <p class="official-site">Official site: <a href="{{ page_url }}">{{ cfg.official_site.split('://', 1)[-1] }}</a></p>
