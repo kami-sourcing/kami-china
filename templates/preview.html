@@ -50,7 +50,7 @@ function render(c) {
   document.getElementById('root').innerHTML = `
   <div class="tv-page">
     <div class="tv-window-bar" aria-hidden="true"><span class="tv-window-title">${esc(name)}</span><span class="tv-window-btns"><i></i><i></i><i></i></span></div>
-    <p class="tv-terminal-only tv-prompt" aria-hidden="true"><b>${esc(c.username || 'you')}@tapvio</b>:<i>~</i>$ whoami</p>
+    <p class="tv-terminal-only tv-prompt" aria-hidden="true"><b>${esc(c.username || 'you')}@kami</b>:<i>~</i>$ whoami</p>
     <header class="tv-head">
       ${c.cover ? `<div class="tv-cover"><img src="${esc(c.cover)}" alt=""></div>` : `<div class="tv-cover tv-cover--blank"${c.avatar ? ` style="--cover-img:url('${esc(c.avatar)}')"` : ''}></div>`}
       <div class="tv-id" data-handle="${esc(handle)}">
