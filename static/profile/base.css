@@ -11,9 +11,19 @@ body.tv{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font:16px
 .tv-skip{position:absolute;left:-999px;top:8px}
 .tv-skip:focus{left:8px;z-index:10;background:var(--fg);color:var(--bg);padding:8px 12px}
 .tv-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.tv-page{max-width:680px;margin:0 auto;padding:56px 22px 32px}
+.tv-page {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 56px 32px 32px;
+}
 
-.tv-page{max-width:680px;margin:0 auto;padding:56px 22px 32px}
+.tv-page {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 56px 32px 32px;
+}
 .tv-cover{display:none}
 .tv-id{display:flex;align-items:center;gap:18px}
 .tv-avatar{width:var(--avatar);height:var(--avatar);flex:none;object-fit:cover;border-radius:50%;background:var(--line)}
