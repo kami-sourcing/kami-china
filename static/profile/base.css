@@ -63,3 +63,106 @@ body.tv{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font:16px
 @media (prefers-reduced-motion:reduce){.tv *,.tv *::before,.tv *::after{animation:none!important;transition:none!important}}
 /* light / dark / auto: themes that support both modes use light-dark() for their colours */
 [data-mode=light]{color-scheme:light}[data-mode=dark]{color-scheme:dark}[data-mode=auto]{color-scheme:light dark}
+/* Responsive layout improvements */
+
+.tv-page {
+  width: 100%;
+  min-width: 0;
+}
+
+.tv-head,
+.tv-body,
+.tv-foot,
+.tv-id,
+.tv-idtext {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.tv-name,
+.tv-headline,
+.tv-loc,
+.tv-bio,
+.tv-about p,
+.tv-lt {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.tv-link {
+  min-width: 0;
+}
+
+.tv-lt {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.tv-ld {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.tv-avatar {
+  max-width: 100%;
+}
+
+@media (max-width: 700px) {
+  .tv-page {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .tv-body {
+    margin-top: 28px;
+  }
+
+  .tv-sec,
+  .tv-about {
+    margin-top: 26px;
+  }
+
+  .tv-link {
+    gap: 10px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .tv-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .tv-name {
+    font-size: 1.35rem;
+  }
+
+  .tv-link {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .tv-social {
+    gap: 6px;
+  }
+
+  .tv-social a {
+    font-size: .82rem;
+    padding: 6px 9px;
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .tv-page {
+    padding-top: 20px;
+  }
+
+  [data-theme=cover] .tv-page {
+    padding-top: 0;
+  }
+
+  [data-theme=cover] .tv-cover {
+    height: clamp(120px, 35vh, var(--cover-height, 200px));
+  }
+}
