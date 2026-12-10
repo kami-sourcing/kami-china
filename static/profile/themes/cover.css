@@ -2,10 +2,25 @@
 [data-theme=cover]{--bg:light-dark(#ffffff,#111214);--fg:light-dark(#16171a,#eeeef0);--muted:light-dark(#62656d,#9b9ea6);
   --line:light-dark(#e4e5e8,#2a2c31);--surface:light-dark(#f6f6f7,#1b1c20);--accent:light-dark(#14532d,#86d4a4);--accent-ink:light-dark(#fff,#0c2416);
   --font-body:"Instrument Sans",system-ui,sans-serif;--font-display:"Instrument Serif",Georgia,serif;--radius:12px;--avatar:112px}
-[data-theme=cover] .tv-page{max-width:760px;padding-top:0}
-[data-theme=cover] .tv-cover{position:relative;display:block;height:clamp(160px,30vw,var(--cover-height,320px));margin:0 -22px;overflow:hidden;background:var(--accent);border-radius:0 0 18px 18px}
+[data-theme=cover] .tv-page {
+  width: 100%;
+  max-width: 1040px;
+  padding-top: 0;
+}
+[data-theme=cover] .tv-cover {
+  position: relative;
+  display: block;
+  height: clamp(150px, 22vw, 320px);
+  margin: 0 -32px;
+  overflow: hidden;
+  background: var(--accent);
+  border-radius: 0 0 18px 18px;
+}
 [data-theme=cover] .tv-cover img{width:100%;height:100%;object-fit:cover}
-[data-theme=cover] .tv-cover--blank{height:clamp(140px,24vw,var(--cover-height,210px));background:color-mix(in srgb,var(--accent) 85%,var(--fg))}
+[data-theme=cover] .tv-cover--blank {
+  height: clamp(140px, 20vw, 280px);
+  background: color-mix(in srgb, var(--accent) 85%, var(--fg));
+}
 [data-theme=cover] .tv-cover--blank::before{content:"";position:absolute;inset:-60px;background:var(--cover-img,none) center/cover;filter:blur(36px) saturate(1.3);opacity:.9}
 [data-theme=cover] .tv-id{position:relative;z-index:1;flex-direction:column;align-items:flex-start;gap:14px;margin-top:calc(var(--avatar) / -2)}
 [data-theme=cover] .tv-avatar{border:5px solid var(--bg);background:var(--surface)}
