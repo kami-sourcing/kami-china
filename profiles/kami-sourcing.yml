@@ -1,17 +1,15 @@
 username: kami-sourcing
 name: "KAMI"
 bio: "Международные закупки · Персональный сервис · Бизнес с Китаем"
-avatar: "https://github.com/kami-sourcing/KAMI/blob/main/avatar_main.png?raw=true"
-cover: "https://github.com/kami-sourcing/KAMI/blob/main/background_clouds.png?raw=true"
+avatar: "https://raw.githubusercontent.com/kami-sourcing/KAMI/main/avatar_main.png"
+cover: "https://raw.githubusercontent.com/kami-sourcing/KAMI/main/background_clouds.png"
 
 style:
   theme: cover
   mode: auto
   accent: "#4b0f11"
   font: ibm-plex-sans
-  cover_height: "400px"
-  cover_fit: "cover"
-
+  cover_height: "250px"
 socials:
   - { label: "Telegram", url: "https://t.me/+79519277760" }
   - { label: "WhatsApp", url: "https://wa.me/79519277760" }
