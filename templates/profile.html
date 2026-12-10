@@ -55,7 +55,7 @@ document.addEventListener('error', e => {
 <a class="tv-skip" href="#main">Skip to links</a>
 <div class="tv-page">
   <div class="tv-window-bar" aria-hidden="true"><span class="tv-window-title">{{ p.name }}</span><span class="tv-window-btns"><i></i><i></i><i></i></span></div>
-  <p class="tv-terminal-only tv-prompt" aria-hidden="true"><b>{{ p.username }}@tapvio</b>:<i>~</i>$ whoami</p>
+  <p class="tv-terminal-only tv-prompt" aria-hidden="true"><b>{{ p.username }}@kami</b>:<i>~</i>$ whoami</p>
 
   <header class="tv-head">
     {% if p.cover %}<div class="tv-cover"><img src="{{ p.cover_url }}" alt="" fetchpriority="high"></div>{% else %}<div class="tv-cover tv-cover--blank"{% if avatar_url %} style="--cover-img:url('{{ avatar_url }}')"{% endif %}></div>{% endif %}
