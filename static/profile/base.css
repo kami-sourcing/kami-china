@@ -11,7 +11,7 @@ body.tv{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font:16px
 .tv-skip{position:absolute;left:-999px;top:8px}
 .tv-skip:focus{left:8px;z-index:10;background:var(--fg);color:var(--bg);padding:8px 12px}
 .tv-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.tv :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.tv-page{max-width:680px;margin:0 auto;padding:56px 22px 32px}
 
 .tv-page{max-width:680px;margin:0 auto;padding:56px 22px 32px}
 .tv-cover{display:none}
