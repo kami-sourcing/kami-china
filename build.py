@@ -158,7 +158,17 @@ def parse_style(data: dict, where: str) -> dict:
     if accent and not HEX_RE.match(accent):
         raise ProfileError(f"{where}: style.accent must be a hex colour like #2240c4")
     s["accent"] = accent
+
+    cover_height = str(style.get("cover_height") or "250px").strip()
+    if not re.fullmatch(r"\d+(?:\.\d+)?(?:px|rem|vh|vw|%)", cover_height):
+        raise ProfileError(
+            f"{where}: style.cover_height must be a valid CSS length "
+            "(for example 250px, 20rem or 30vh)"
+        )
+    s["cover_height"] = cover_height
+
     return s
+
 
 
 def load_profile(path: Path, demo: bool = False) -> dict:
