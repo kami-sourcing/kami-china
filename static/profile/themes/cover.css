@@ -41,7 +41,7 @@
 /* Responsive cover layout */
 
 [data-theme=cover] .tv-page {
-  width: min(100% - clamp(24px, 5vw, 96px), 1440px);
+  width: min(96vw, 1800px);
   max-width: none;
   padding-top: 0;
 }
