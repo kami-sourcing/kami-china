@@ -202,6 +202,7 @@ def load_profile(path: Path, demo: bool = False) -> dict:
         "style": parse_style(data, where),
         "avatar": _image(data.get("avatar"), where, "avatar"),
         "cover": _image(data.get("cover"), where, "cover"),
+        "wechat_qr": _image(data.get("wechat_qr"), where, "wechat_qr"),
     }
     if not p["name"]:
         raise ProfileError(f"{where}: name is required")
