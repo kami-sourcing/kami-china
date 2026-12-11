@@ -3,6 +3,7 @@ name: "KAMI"
 bio: "Международные закупки · Персональный сервис · Бизнес с Китаем"
 avatar: "https://raw.githubusercontent.com/kami-sourcing/KAMI/main/avatar.png"
 cover: "https://raw.githubusercontent.com/kami-sourcing/KAMI/main/background_clouds.png"
+wechat_qr: "https://raw.githubusercontent.com/kami-sourcing/KAMI/main/wechat qr.png"
 
 style:
   theme: cover
@@ -13,6 +14,5 @@ style:
 socials:
   - { label: "Telegram", url: "https://t.me/+79519277760" }
   - { label: "WhatsApp", url: "https://wa.me/79519277760" }
-  - { label: "WeChat", url: "https://u.wechat.com/EDMSxdmB304BStcsfiyKB5g?s=3" }
   - { label: "Instagram", url: "https://www.instagram.com/kami.sourcing?lqvp=MTQ5Nml2MXNwNnJ6cw==" }
   - { label: "Mail", url: "mailto:kami.sourcing@gmail.com" }
