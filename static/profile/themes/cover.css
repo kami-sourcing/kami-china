@@ -38,3 +38,25 @@
 [data-theme=cover] .is-featured .tv-ld,[data-theme=cover] .is-featured .tv-desc{color:inherit;opacity:.8}
 [data-theme=cover] .tv-ico{border-radius:5px}
 @media (max-width:520px){[data-theme=cover] .tv-cover{margin:0 -16px}[data-theme=cover] .tv-page{padding-top:0}}
+/* Responsive cover layout */
+
+[data-theme=cover] .tv-page {
+  width: min(100% - clamp(24px, 5vw, 96px), 1440px);
+  max-width: none;
+  padding-top: 0;
+}
+
+[data-theme=cover] .tv-cover {
+  margin-inline: calc(-1 * clamp(16px, 2.5vw, 40px));
+  height: clamp(150px, 24vw, 360px);
+}
+
+[data-theme=cover] .tv-cover--blank {
+  height: clamp(140px, 20vw, 300px);
+}
+
+@media (max-width: 520px) {
+  [data-theme=cover] .tv-cover {
+    margin-inline: -16px;
+  }
+}
