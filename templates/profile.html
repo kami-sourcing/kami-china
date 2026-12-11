@@ -72,8 +72,25 @@ document.addEventListener('error', e => {
     {% if p.socials %}
     <ul class="tv-social" aria-label="Profiles">
       {% for x in p.socials %}
-      <li><a href="{{ x.url }}"{% if x.rel %} rel="{{ x.rel }}" target="_blank"{% endif %}>{% if x.url.startswith('http') %}<img src="https://icons.duckduckgo.com/ip3/{{ x.url | domain }}.ico" alt="" data-fb="{{ x.label[:1] }}" width="18" height="18" loading="lazy">{% endif %}{{ x.label }}</a></li>
-      {% endfor %}
+     <li>
+  <a href="{{ x.url }}"{% if x.rel %} rel="{{ x.rel }}" target="_blank"{% endif %}>
+    {% if 't.me/' in x.url %}
+      <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="" width="18" height="18">
+    {% elif 'wa.me/' in x.url or 'whatsapp.com' in x.url %}
+      <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" width="18" height="18">
+    {% elif 'instagram.com' in x.url %}
+      <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="" width="18" height="18">
+    {% elif x.url.startswith('mailto:') %}
+      <svg class="tv-social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2"/>
+        <path d="m3 7 9 6 9-6"/>
+      </svg>
+    {% elif x.url.startswith('http') %}
+      <img src="https://icons.duckduckgo.com/ip3/{{ x.url | domain }}.ico" alt="" data-fb="{{ x.label[:1] }}" width="18" height="18" loading="lazy">
+    {% endif %}
+    {{ x.label }}
+  </a>
+</li>
     </ul>
     {% endif %}
     <div class="tv-actions">
